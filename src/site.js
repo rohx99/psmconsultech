@@ -22,15 +22,15 @@ export const company = {
     pincode: "395007",
     country: "India",
   },
-  email: "info@psmconsultech.com",
-  supportEmail: "support@psmconsultech.com",
-  privacyEmail: "privacy@psmconsultech.com",
+  email: "psmconsultech@gmail.com",
+  supportEmail: "psmconsultech@gmail.com",
+  privacyEmail: "psmconsultech@gmail.com",
   phone: "+91 9769663301",
   hours: "Monday to Saturday, 10:00 am – 6:00 pm IST",
   jurisdiction: "Surat", // courts for the Terms
   grievanceOfficer: {
     name: "Kalpeshbhai Shanabhai Valand",
-    email: "grievance@psmconsultech.com",
+    email: "psmconsultech@gmail.com",
   },
   policiesUpdated: "27 December 2026",
 };
